@@ -1,12 +1,12 @@
 function irInventario(){
 
-window.location="login.html"
+window.location="index.html"
 
 }
 
 function logout(){
 
 localStorage.removeItem("login")
-window.location="login.html"
+window.location="index.html"
 
 }
