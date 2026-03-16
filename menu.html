@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Panel Restaurante</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+<h1>🍽️ Panel de Administración</h1>
+
+<button onclick="logout()" class="logout">Cerrar sesión</button>
+
+<div class="cards">
+
+<a href="inventario.html#ver" class="card">
+📦  
+<h3>Agregar al Inventario</h3>
+<p>Consultar, agregar, actualizar o eliminar productos</p>
+</a>
+
+<a href="#" class="card">
+💰  
+<h3>Ventas</h3>
+<p>Registrar ventas</p>
+</a>
+
+<a href="#" class="card">
+📊  
+<h3>Reportes</h3>
+<p>Ver estadísticas</p>
+</a>
+
+</div>
+
+</div>
+
+<script>
+
+function logout(){
+
+localStorage.removeItem("login")
+window.location="login.html"
+
+}
+
+</script>
+
+</body>
+</html>

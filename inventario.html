@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Inventario</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+<button onclick="volver()">⬅ Volver al menú</button>
+
+<h2>Inventario Restaurante</h2>
+
+<h3>Agregar Producto</h3>
+
+<input id="producto" placeholder="Producto">
+<input id="cantidad" placeholder="Cantidad">
+<input id="precio" placeholder="Precio">
+
+<button onclick="agregar()">Agregar Producto</button>
+<button onclick="actualizar()">Actualizar Producto</button>
+
+<h3>Lista de Inventario</h3>
+
+<table>
+
+<thead>
+<tr>
+<th>ID</th>
+<th>Producto</th>
+<th>Cantidad</th>
+<th>Precio</th>
+<th>Acciones</th>
+</tr>
+</thead>
+
+<tbody id="tabla"></tbody>
+
+</table>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+<script src="js/supabase.js"></script>
+<script src="js/inventario.js"></script>
+
+<script>
+
+function volver(){
+
+window.location="menu.html"
+
+}
+
+</script>
+
+</body>
+</html>

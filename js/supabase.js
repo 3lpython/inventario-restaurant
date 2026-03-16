@@ -1,0 +1,4 @@
+const SUPABASE_URL = "https://owmswlbxjheboduprdxi.supabase.co"
+const SUPABASE_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im93bXN3bGJ4amhlYm9kdXByZHhpIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzM2MTcwNTYsImV4cCI6MjA4OTE5MzA1Nn0.pnj3DybKnZoXd1HwlatXWXiztYndJ1vDo2oeaJhuXBk"
+
+window.supabaseClient = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY)
