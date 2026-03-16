@@ -1,6 +1,6 @@
 function irInventario(){
 
-window.location="inventario.html"
+window.location="login.html"
 
 }
 
